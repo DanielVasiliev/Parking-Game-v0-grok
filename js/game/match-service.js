@@ -6,7 +6,7 @@ import { clamp } from '../numbers.js';
 // without online matches and shows nothing of them.
 const SERVICE = {
   site: 'danielvasiliev.github.io',
-  url: '', // off until this copy has its own match service
+  url: 'wss://parking-match-grok.parking-game-v0.workers.dev',
   ...window.MATCH_SERVICE,
 };
 const PROTOCOL = 2; // raise it here and in server/match.js when what they say to each other changes

@@ -15,7 +15,7 @@ function check(passed, text) {
 }
 
 const chooseLowGraphics = () =>
-  localStorage.setItem('parking-sim', JSON.stringify({ level: 'low' }));
+  localStorage.setItem('parking-grok-sim', JSON.stringify({ level: 'low' }));
 
 /** Drives as fast as it can, notes where everybody is every second, and ends the run. */
 async function driveWithPilot({ hitsWall }) {

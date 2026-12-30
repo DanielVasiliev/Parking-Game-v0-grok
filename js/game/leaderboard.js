@@ -17,7 +17,9 @@ import {
 } from './score-service.js';
 import { game, scenarioOf } from './state.js';
 
-const KEY = 'parking-board';
+// Saved data is shared by everything on danielvasiliev.github.io, so this name differs from the one in
+// the original Parking-Game-v0.
+const KEY = 'parking-grok-board';
 const PLACES = 10;
 
 // Who plays on this device, kept in the browser. "best" is, for each board, the best

@@ -2,7 +2,9 @@
 
 import { chooseScenario, game, scenarioOf } from './state.js';
 
-const KEY = 'parking-sim';
+// Saved data is shared by everything on danielvasiliev.github.io, so this name differs from the one in
+// the original Parking-Game-v0.
+const KEY = 'parking-grok-sim';
 const { car, weather, time } = game.scenario;
 
 const settings = {

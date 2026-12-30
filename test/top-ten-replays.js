@@ -59,9 +59,9 @@ function pretendService() {
 }
 
 function prepare(service) {
-  if (!localStorage.getItem('parking-sim')) {
+  if (!localStorage.getItem('parking-grok-sim')) {
     const pick = { car: 'city65', weather: 'clear', time: 'noon' };
-    localStorage.setItem('parking-sim', JSON.stringify({ level: 'low', pick }));
+    localStorage.setItem('parking-grok-sim', JSON.stringify({ level: 'low', pick }));
   }
 
   window.SCORE_SERVICE = { site: '127.0.0.1', url: service };

@@ -97,7 +97,7 @@ const apart = (a, b) => Math.hypot(a[0] - b[0], a[1] - b[1]);
 async function openPhones(browser, server, port) {
   const prepare = `
     window.MATCH_SERVICE = { site: '127.0.0.1', url: 'ws://127.0.0.1:${port}' };
-    localStorage.setItem('parking-sim', JSON.stringify({ level: 'low' }));`;
+    localStorage.setItem('parking-grok-sim', JSON.stringify({ level: 'low' }));`;
   const options = { viewport: { width: 412, height: 800 }, prepare };
   const open = () => openGame(browser, server.url, options);
   return Promise.all([open(), open()]);

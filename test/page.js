@@ -18,8 +18,8 @@ function check(passed, text) {
  * everybody, which must not keep the FPS counter off.
  */
 function chooseLowGraphics() {
-  if (!localStorage.getItem('parking-sim')) {
-    localStorage.setItem('parking-sim', JSON.stringify({ level: 'low', frameCounter: 'off' }));
+  if (!localStorage.getItem('parking-grok-sim')) {
+    localStorage.setItem('parking-grok-sim', JSON.stringify({ level: 'low', frameCounter: 'off' }));
   }
 }
 
@@ -149,7 +149,7 @@ async function testParking(page) {
   check(Number.parseInt(await stat('fps'), 10) > 0, `${await stat('fps')} FPS on average`);
   check((await stat('city')) === '0 lire', 'and nothing broken in the city');
   const bests = await page.evaluate(
-    () => Object.keys(JSON.parse(localStorage.getItem('parking-sim')).bests).length,
+    () => Object.keys(JSON.parse(localStorage.getItem('parking-grok-sim')).bests).length,
   );
   check(bests === 1, 'the best run is kept in the browser');
 }
