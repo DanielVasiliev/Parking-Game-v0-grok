@@ -1,5 +1,5 @@
 {
-  "name": "parking-match",
+  "name": "parking-match-grok",
   "main": "match.js",
   "compatibility_date": "2026-12-01",
   "workers_dev": true,
@@ -12,6 +12,6 @@
   },
   "migrations": [{ "tag": "v1", "new_sqlite_classes": ["WaitingRoom", "MatchRoom"] }],
   "ratelimits": [
-    { "name": "LIMIT", "namespace_id": "1002", "simple": { "limit": 30, "period": 60 } },
+    { "name": "LIMIT", "namespace_id": "1004", "simple": { "limit": 30, "period": 60 } },
   ],
 }

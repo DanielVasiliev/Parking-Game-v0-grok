@@ -1,21 +1,21 @@
 # Parking game
 
-[![Latest version](docs/version.svg)](https://github.com/DanielVasiliev/Parking-Game-v0/releases)
+[![Latest version](docs/version.svg)](https://github.com/DanielVasiliev/Parking-Game-v0-grok/releases)
 
 Built exclusively through the Claude Code app with Claude Opus 5.6, in 4 days (December 26 to 29, 2026), with at most 6 agents
 working on the game in parallel. 854 million tokens so far.
 
-**Play it: <https://danielvasiliev.github.io/Parking-Game-v0/>**
+**Play it: <https://danielvasiliev.github.io/Parking-Game-v0-grok/>**
 
 Latest updates:
 
 <!-- latest: written by tools/version.sh from CHANGELOG.md -->
 
+- Own top 10 and online match
 - Mail vans
 - Electricians on a lift truck
 - Gas station workers, lanes and electric cables
 - Football ground in the slums
-- Barbers
 
 <!-- /latest -->
 
@@ -163,6 +163,14 @@ a second. A replay (`js/game/replay.js`) builds the town with the same dice and 
 happens again exactly as it did. The recording also says where the car was, fifteen times a second. In a browser that rounds
 differently, or after a change to how cars drive, this brings the car back to its line, but the people beside it may do something
 else. A minute takes about 10 KB. `js/game/film-cameras.js` looks for places to film from.
+
+## Apart from the original
+
+This game began as a copy of [Parking-Game-v0](https://github.com/DanielVasiliev/Parking-Game-v0) and shares nothing with it while it
+runs. At Cloudflare it has the database and Worker `parking-scores-grok`, the Worker `parking-match-grok` and a Turnstile key of its own.
+Both games are served from danielvasiliev.github.io, where browsers keep saved data together, so settings, best runs and the nickname
+are saved under other names here (`KEY` in `js/game/settings.js` and `js/game/leaderboard.js`). When code is copied over from the original,
+keep these names and addresses and the two `wrangler.jsonc` files as they are.
 
 ## The shared top 10
 

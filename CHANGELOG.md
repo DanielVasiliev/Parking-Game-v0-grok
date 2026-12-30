@@ -1,7 +1,13 @@
 # Release notes
 
 One section per version, newest first. The number is the one in Settings, on the start screen. When a change reaches `main`, `tools/release.sh`
-turns its section into a [GitHub release](https://github.com/DanielVasiliev/Parking-Game-v0/releases).
+turns its section into a [GitHub release](https://github.com/DanielVasiliev/Parking-Game-v0-grok/releases).
+
+## 185 · Own top 10 and online match
+
+- The top 10 is back, with a database of its own. It starts empty, and no score goes to or comes from the original game.
+- The online match is back too. You only meet players of this version.
+- Settings, best runs and the nickname are saved apart from the original game, so in this version they start fresh once.
 
 ## 183 · Mail vans
 

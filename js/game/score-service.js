@@ -6,8 +6,8 @@
 // server/worker.js when the route or the scoring changes.
 const SERVICE = {
   site: 'danielvasiliev.github.io',
-  url: '', // off until this copy has its own score service and database
-  sitekey: '0x4AAAAAAHEIVdYJOtSJ1Bci',
+  url: 'https://parking-scores-grok.parking-game-v0.workers.dev',
+  sitekey: '0x4AAAAAAHKA1YuPd82hiT2H',
   boards: { home: 'home-2', delivery: 'delivery-2' },
   ...window.SCORE_SERVICE,
 };

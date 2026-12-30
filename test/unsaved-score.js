@@ -48,7 +48,7 @@ function pretendService(scores) {
 }
 
 function usePretendService(service) {
-  localStorage.setItem('parking-sim', JSON.stringify({ level: 'low' }));
+  localStorage.setItem('parking-grok-sim', JSON.stringify({ level: 'low' }));
   window.SCORE_SERVICE = { site: '127.0.0.1', url: service };
 }
 
